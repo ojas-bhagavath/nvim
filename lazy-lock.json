@@ -31,9 +31,9 @@
   "tokyonight.nvim": { "branch": "main", "commit": "d8e9ca64c0b8e574051f14bf1486ecd12b81de89" },
   "tree-sitter-manager.nvim": { "branch": "main", "commit": "81d83444d3ad56f613b70510a54313b44963a868" },
   "typst-preview.nvim": { "branch": "master", "commit": "b231e0e318378782b210ab57aaf7d81d3b0eea12" },
-  "undotree": { "branch": "main", "commit": "ae312c61558ee41316e992d3bae3afea2a77f62c" },
+  "undotree": { "branch": "main", "commit": "3fa4a39342f328f08695167c498f08d5fdb9d078" },
   "vim-hugo": { "branch": "master", "commit": "324fb8c7371d31701349c1192e25a0bdcf9898f8" },
-  "vimtex": { "branch": "master", "commit": "8787e6d030e9aee63dbe8b445862358a93b421bb" },
+  "vimtex": { "branch": "master", "commit": "42873e106035627818982e739faf124a660d84d8" },
   "which-key.nvim": { "branch": "main", "commit": "3aab2147e74890957785941f0c1ad87d0a44c15a" },
   "yazi.nvim": { "branch": "main", "commit": "28ebf7eceb08ae47dbc988f0e93593c4c9f15a05" }
 }
