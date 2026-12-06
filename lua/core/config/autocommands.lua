@@ -60,6 +60,7 @@ vim.api.nvim_create_autocmd("FileType", {
         "leaninfo",
         "lspinfo",
         "notify",
+        "nvim-pack",
         "qf",
         "snacks_win",
         "tsplayground",
