@@ -1,1 +1,1 @@
-../tex/env.lua
+/home/ojas/.config/nvim/lua/core/snippets/markdown/../tex/env.lua

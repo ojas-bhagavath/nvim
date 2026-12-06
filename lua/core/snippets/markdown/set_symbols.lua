@@ -1,1 +1,1 @@
-../tex/set_symbols.lua
+/home/ojas/.config/nvim/lua/core/snippets/markdown/../tex/set_symbols.lua

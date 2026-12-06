@@ -1,1 +1,1 @@
-../tex/binary_operators.lua
+/home/ojas/.config/nvim/lua/core/snippets/markdown/../tex/binary_operators.lua

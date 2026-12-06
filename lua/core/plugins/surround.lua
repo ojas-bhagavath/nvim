@@ -1,6 +1,5 @@
-return {
-    "kylechui/nvim-surround",
-    event = { "BufReadPost", "BufWritePost", "BufNewFile" },
-    main = "nvim-surround",
-    opts = {},
-}
+vim.pack.add({
+	"https://github.com/kylechui/nvim-surround",
+})
+
+require("nvim-surround").setup({})

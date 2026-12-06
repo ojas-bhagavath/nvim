@@ -1,1 +1,1 @@
-../tex/math_fonts.lua
+/home/ojas/.config/nvim/lua/core/snippets/markdown/../tex/math_fonts.lua

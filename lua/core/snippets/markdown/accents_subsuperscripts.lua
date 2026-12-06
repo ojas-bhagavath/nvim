@@ -1,1 +1,1 @@
-../tex/accents_subsuperscripts.lua
+/home/ojas/.config/nvim/lua/core/snippets/markdown/../tex/accents_subsuperscripts.lua

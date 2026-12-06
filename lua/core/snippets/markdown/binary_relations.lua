@@ -1,1 +1,1 @@
-../tex/binary_relations.lua
+/home/ojas/.config/nvim/lua/core/snippets/markdown/../tex/binary_relations.lua

@@ -1,1 +1,1 @@
-../tex/greek.lua
+/home/ojas/.config/nvim/lua/core/snippets/markdown/../tex/greek.lua

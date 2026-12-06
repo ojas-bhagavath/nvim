@@ -1,8 +1,7 @@
-return {
-    "Julian/lean.nvim",
-    event = { "BufReadPre *.lean", "BufNewFile *.lean" },
-    dependencies = {},
-    opts = {
-        mappings = true,
-    },
+vim.pack.add({
+    "https://github.com/Julian/lean.nvim",
+})
+
+vim.g.lean_config = {
+    mappings = true,
 }

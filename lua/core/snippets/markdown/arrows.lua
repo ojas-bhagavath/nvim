@@ -1,1 +1,1 @@
-../tex/arrows.lua
+/home/ojas/.config/nvim/lua/core/snippets/markdown/../tex/arrows.lua

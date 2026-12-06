@@ -1,1 +1,1 @@
-../tex/big_stuff.lua
+/home/ojas/.config/nvim/lua/core/snippets/markdown/../tex/big_stuff.lua
