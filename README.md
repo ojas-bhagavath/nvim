@@ -2,7 +2,7 @@
 
 ## Install Instructions
 
-> Install requires [neovim](https://github.com/neovim/neovim) 0.9+. Always review the code before installing a configuration.
+> Install requires [neovim](https://github.com/neovim/neovim) 0.12+. Always review the code before installing a configuration.
 
 Backup your existing config:
 
