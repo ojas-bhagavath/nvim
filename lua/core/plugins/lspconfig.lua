@@ -2,73 +2,85 @@ vim.pack.add({
     "https://github.com/neovim/nvim-lspconfig",
 })
 
-vim.api.nvim_create_autocmd("LspProgress", {
-    ---@param ev {data: {client_id: integer, params: lsp.ProgressParams}}
-    callback = function(ev)
-        local spinner = { "⠋", "⠙", "⠹", "⠸", "⠼", "⠴", "⠦", "⠧", "⠇", "⠏" }
-
-        vim.notify(vim.lsp.status(), vim.log.levels.INFO, {
-            id = "lsp_progress",
-            title = "LSP Progress",
-            opts = function(notif)
-                notif.icon = ev.data.params.value.kind == "end" and " " or spinner[math.floor(vim.uv.hrtime() / (1e6 * 80)) % #spinner + 1]
-            end,
-        })
-    end,
-})
-
 vim.api.nvim_create_autocmd("LspAttach", {
-    callback = function(args)
-        local bufnr = args.buf
-
-        local map = function(mode, lhs, rhs, desc)
-            vim.keymap.set(mode, lhs, rhs, {
-                buffer = bufnr,
-                silent = true,
-                desc = desc,
-            })
-        end
-
-        map("n", "<leader>ld", function()
+    callback = function(event)
+        vim.keymap.set("n", "<leader>ld", function()
             Snacks.picker.lsp_definitions()
-        end, "Show LSP Definitions")
+        end, {
+            buffer = event.buf,
+            silent = true,
+            desc = "LSP Definitions",
+        })
 
-        map("n", "<leader>lR", function()
+        vim.keymap.set("n", "<leader>lR", function()
             Snacks.picker.lsp_references()
-        end, "Show LSP References")
+        end, {
+            buffer = event.buf,
+            silent = true,
+            desc = "LSP References",
+        })
 
-        map("n", "<leader>li", function()
+        vim.keymap.set("n", "<leader>li", function()
             Snacks.picker.lsp_implementations()
-        end, "Show LSP Implementations")
+        end, {
+            buffer = event.buf,
+            silent = true,
+            desc = "LSP Implementations",
+        })
 
-        map("n", "<leader>lt", function()
+        vim.keymap.set("n", "<leader>lt", function()
             Snacks.picker.lsp_type_definitions()
-        end, "Show LSP Type Definition")
+        end, {
+            buffer = event.buf,
+            silent = true,
+            desc = "LSP Type Definitions",
+        })
 
-        map("n", "<leader>ls", function()
+        vim.keymap.set("n", "<leader>ls", function()
             Snacks.picker.lsp_symbols()
-        end, "Show LSP Document Symbols")
+        end, {
+            buffer = event.buf,
+            silent = true,
+            desc = "LSP Symbols",
+        })
 
-        map("n", "<leader>lD", vim.lsp.buf.declaration, "Show LSP Declarations")
+        vim.keymap.set("n", "<leader>lD", vim.lsp.buf.declaration, {
+            buffer = event.buf,
+            silent = true,
+            desc = "LSP Declaration",
+        })
 
-        map({ "n", "x" }, "<leader>ca", vim.lsp.buf.code_action, "Show LSP Code Actions")
+        vim.keymap.set({ "n", "x" }, "<leader>ca", vim.lsp.buf.code_action, {
+            buffer = event.buf,
+            silent = true,
+            desc = "Code Action",
+        })
 
-        map("n", "<leader>lr", vim.lsp.buf.rename, "LSP Rename")
+        vim.keymap.set("n", "<leader>lr", vim.lsp.buf.rename, {
+            buffer = event.buf,
+            silent = true,
+            desc = "LSP Rename",
+        })
 
-        map("n", "<leader>dd", vim.diagnostic.open_float, "Show Line Diagnostics")
+        vim.keymap.set("n", "<leader>lh", vim.lsp.buf.hover, {
+            buffer = event.buf,
+            silent = true,
+            desc = "Hover Documentation",
+        })
 
-        map("n", "<leader>db", function()
+        vim.keymap.set("n", "<leader>dd", vim.diagnostic.open_float, {
+            buffer = event.buf,
+            silent = true,
+            desc = "Line Diagnostics",
+        })
+
+        vim.keymap.set("n", "<leader>db", function()
             Snacks.picker.diagnostics()
-        end, "Show Buffer Diagnostics")
-
-        map("n", "<leader>lh", vim.lsp.buf.hover, "Hovered Object Documentation")
-
-        map("n", "<leader>rl", function()
-            vim.cmd("LspRestart")
-            vim.notify("LSP Restarted!", vim.log.levels.INFO, {
-                title = "LSP",
-            })
-        end, "Restart LSP")
+        end, {
+            buffer = event.buf,
+            silent = true,
+            desc = "Buffer Diagnostics",
+        })
     end,
 })
 

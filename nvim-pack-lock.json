@@ -65,11 +65,11 @@
       "src": "https://github.com/nvim-mini/mini.move"
     },
     "mini.nvim": {
-      "rev": "0c217d265e70fa769ddd4f86d2d147134ed315a4",
+      "rev": "98b42cdb64ca6ab36ec4f5a623f983a9fd579a96",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "mini.operators": {
-      "rev": "4d4f06fa2147dcbf04dd37b8dd205c61165b8cfd",
+      "rev": "9d6bbc6bd6280e0feec1183ce6606baa076b8ff5",
       "src": "https://github.com/nvim-mini/mini.operators"
     },
     "mini.pairs": {
@@ -129,7 +129,7 @@
       "src": "https://github.com/folke/which-key.nvim"
     },
     "yazi.nvim": {
-      "rev": "806bdbf6f98baf1dde8a4aa42c97a430f8ff63ce",
+      "rev": "6bac6f9547c0b73bb8888c1bd86f1f697fde3098",
       "src": "https://github.com/mikavilpas/yazi.nvim"
     }
   }
