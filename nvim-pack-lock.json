@@ -25,7 +25,7 @@
       "src": "https://github.com/MagicDuck/grug-far.nvim"
     },
     "lean.nvim": {
-      "rev": "3e37a39482bcbad6519d564477a97b6520c26230",
+      "rev": "c5ee3a933a349dbda2c33f687481745c48b0d093",
       "src": "https://github.com/Julian/lean.nvim"
     },
     "lualine.nvim": {
@@ -65,7 +65,7 @@
       "src": "https://github.com/nvim-mini/mini.move"
     },
     "mini.nvim": {
-      "rev": "98b42cdb64ca6ab36ec4f5a623f983a9fd579a96",
+      "rev": "040748f045a874174257a79a5cb3ac3e4d74e3bf",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "mini.operators": {
@@ -105,7 +105,7 @@
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
     "snacks.nvim": {
-      "rev": "882c996cf28183f4d63640de0b4c02ec886d01f2",
+      "rev": "997300fbdfe5996eb6989c927df1ea064937406d",
       "src": "https://github.com/folke/snacks.nvim"
     },
     "tokyonight.nvim": {
@@ -129,7 +129,7 @@
       "src": "https://github.com/folke/which-key.nvim"
     },
     "yazi.nvim": {
-      "rev": "6bac6f9547c0b73bb8888c1bd86f1f697fde3098",
+      "rev": "8872a9cf14acd10c852b97b2d39a0d679aaa4a8e",
       "src": "https://github.com/mikavilpas/yazi.nvim"
     }
   }
