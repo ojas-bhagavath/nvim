@@ -23,7 +23,7 @@ local opts = {
         "prettier",
         "shfmt",
         "stylua",
-        "taplo",
+        "tombi",
         "tex-fmt",
         "texlab",
         "tinymist",
