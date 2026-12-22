@@ -133,7 +133,7 @@
       "src": "https://github.com/folke/which-key.nvim"
     },
     "yazi.nvim": {
-      "rev": "add9cc7ac3614e2a020f3966784215018975262e",
+      "rev": "4526e6dfe56ce1bdb29200310e36a2596ee735b4",
       "src": "https://github.com/mikavilpas/yazi.nvim"
     }
   }
