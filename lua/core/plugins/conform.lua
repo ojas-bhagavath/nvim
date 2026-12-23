@@ -13,7 +13,6 @@ require("conform").setup({
             inherit = true,
             prepend_args = {
                 "--nowrap",
-                "--tabsize=4",
             },
         },
 
