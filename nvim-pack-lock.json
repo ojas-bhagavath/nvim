@@ -125,7 +125,7 @@
       "src": "https://github.com/chomosuke/typst-preview.nvim"
     },
     "vimtex": {
-      "rev": "daf575db25140aea53506dd4df4bb184d267f509",
+      "rev": "c89139506868a121ef86757b3087970a0af4fa8c",
       "src": "https://github.com/lervag/vimtex"
     },
     "which-key.nvim": {
@@ -133,7 +133,7 @@
       "src": "https://github.com/folke/which-key.nvim"
     },
     "yazi.nvim": {
-      "rev": "1fe42de50a69393d4cf08ec363b9bdc9717d6961",
+      "rev": "263bd9c69e1642e5ed414f61069cde13fb769d0c",
       "src": "https://github.com/mikavilpas/yazi.nvim"
     }
   }
