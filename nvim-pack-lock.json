@@ -57,7 +57,7 @@
       "src": "https://github.com/nvim-mini/mini.hipatterns"
     },
     "mini.icons": {
-      "rev": "5d58117d176c133f4cb5585ec8cb3450881c89a0",
+      "rev": "a1cd71362cf7dbb60dd9cdcfbd3cda9665b2b4a4",
       "src": "https://github.com/nvim-mini/mini.icons"
     },
     "mini.move": {
@@ -65,7 +65,7 @@
       "src": "https://github.com/nvim-mini/mini.move"
     },
     "mini.nvim": {
-      "rev": "405e0ae1be9bde09a0678be6957ac5abaa37fdde",
+      "rev": "017e1379c5a2670f4556de5354c2b8598976cb5e",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "mini.operators": {
@@ -125,7 +125,7 @@
       "src": "https://github.com/chomosuke/typst-preview.nvim"
     },
     "vimtex": {
-      "rev": "c89139506868a121ef86757b3087970a0af4fa8c",
+      "rev": "98bf9424dcf7c51c9e15870a207bf4528be7d79a",
       "src": "https://github.com/lervag/vimtex"
     },
     "which-key.nvim": {
