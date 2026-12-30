@@ -81,7 +81,7 @@
       "src": "https://github.com/nvim-mini/mini.splitjoin"
     },
     "nvim-lspconfig": {
-      "rev": "57a0b8f0d20062ba0f8bf821f02eec96c99461d9",
+      "rev": "37967137030908f63fe654affe22d71cd2abf7d1",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-spider": {
@@ -133,7 +133,7 @@
       "src": "https://github.com/folke/which-key.nvim"
     },
     "yazi.nvim": {
-      "rev": "feed3246a34b23a02846b4c72f6a59f87dc689c0",
+      "rev": "1c35bac2f451ff1f95717083ef09c85b67f56acb",
       "src": "https://github.com/mikavilpas/yazi.nvim"
     }
   }
