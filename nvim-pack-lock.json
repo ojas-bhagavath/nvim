@@ -5,7 +5,7 @@
       "src": "https://github.com/L3MON4D3/LuaSnip"
     },
     "blink.cmp": {
-      "rev": "450825b13c2a0053ce045c7401593e55343aa8db",
+      "rev": "8f2c81103f2ca612fb8c7a81e493677e38fb1756",
       "src": "https://github.com/saghen/blink.cmp"
     },
     "blink.lib": {
@@ -65,7 +65,7 @@
       "src": "https://github.com/nvim-mini/mini.move"
     },
     "mini.nvim": {
-      "rev": "d5b9f1220858198d38b4d34c985aef086ac3e3c8",
+      "rev": "39468cd51bbab2ac36688294393977d0c6e53ff2",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "mini.operators": {
@@ -109,7 +109,7 @@
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
     "snacks.nvim": {
-      "rev": "f0b53692ffae53647b2cfd2627e8d9254994fa04",
+      "rev": "b7ad0b6936caf42f8b62602db05b13dcad749783",
       "src": "https://github.com/folke/snacks.nvim"
     },
     "tokyonight.nvim": {
@@ -133,7 +133,7 @@
       "src": "https://github.com/folke/which-key.nvim"
     },
     "yazi.nvim": {
-      "rev": "1c35bac2f451ff1f95717083ef09c85b67f56acb",
+      "rev": "7ef79c6d36cd0c83605f9eefcfc0ac8f0d3fdbc2",
       "src": "https://github.com/mikavilpas/yazi.nvim"
     }
   }
